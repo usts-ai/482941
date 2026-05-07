@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Press+Start+2P&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Nunito', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.font-pixel {
+  font-family: 'Press Start 2P', monospace;
+}
+
+.pixel-frame-dark {
+  box-shadow:
+    0 0 0 2px #00e5ff,
+    0 0 0 4px #1a1a2e,
+    0 0 24px rgba(0, 229, 255, 0.35);
+}
+
+.pixel-frame-light {
+  box-shadow:
+    0 0 0 3px #355e3b,
+    0 0 0 6px #87ceeb,
+    0 8px 0 #2d5016;
+}
+
+.crt-grid {
+  background-image:
+    linear-gradient(rgba(0, 229, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 229, 255, 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.block-grid {
+  background-image:
+    linear-gradient(rgba(53, 94, 59, 0.12) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(53, 94, 59, 0.12) 2px, transparent 2px);
+  background-size: 24px 24px;
+}
+
+.pixel-img {
+  image-rendering: pixelated;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
